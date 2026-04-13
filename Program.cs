@@ -8,7 +8,7 @@ public class Program
     {
         //new GenerateYear().Create(2018);
 
-        string day = "7";
+        string day = "8";
         string year = "2018";
         
         var type = Type.GetType($"Test{day}_{year}");

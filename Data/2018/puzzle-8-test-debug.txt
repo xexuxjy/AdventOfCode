@@ -1,0 +1,2 @@
+The sum of the metadata is 66
+Elapsed = 20.35 ms
