@@ -474,6 +474,45 @@ public static class Helper
         return sb.ToString();
     }
 
+    public static string DrawGridSparse(List<IntVector2> data)
+    {
+        int minx = int.MaxValue;
+        int maxx = int.MinValue;
+        int miny = int.MaxValue;
+        int maxy = int.MinValue;
+
+        foreach (IntVector2 v in data)
+        {
+            minx = Math.Min(minx, v.X);
+            maxx = Math.Max(maxx, v.X);
+            miny = Math.Min(miny, v.Y);
+            maxy = Math.Max(maxy, v.Y);
+        }
+        
+        int width = maxx - minx;
+        int height = maxy - miny;
+        
+        StringBuilder sb = new StringBuilder();
+        
+        for (int y = miny; y <= maxy; ++y)
+        {
+            for (int x = minx; x <= maxx; ++x)
+            {
+                if (data.Contains(new IntVector2(x, y)))
+                {
+                    sb.Append("#");
+                }
+                else
+                {
+                    sb.Append(".");
+                }
+            }
+            sb.AppendLine();
+        }
+
+        return sb.ToString();
+    }
+    
 
     public static int[] GetNumGrid(List<string> data, ref int width, ref int height)
     {

@@ -1,0 +1,9 @@
+The highest score for 9 and 25 is 32
+The highest score for 10 and 1618 is 8317
+The highest score for 13 and 7999 is 146373
+The highest score for 17 and 1104 is 2720
+The highest score for 21 and 6111 is 54718
+The highest score for 30 and 5807 is 37305
+The highest score for 424 and 71144 is 405143
+The highest score for 424 and 7114400 is 3411514667
+Elapsed = 1501.8224 ms
