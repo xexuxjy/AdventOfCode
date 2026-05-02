@@ -1,0 +1,2 @@
+The best position for 5177  SS 8 is 231,135 with a power of 80.
+Elapsed = 207780.9034 ms

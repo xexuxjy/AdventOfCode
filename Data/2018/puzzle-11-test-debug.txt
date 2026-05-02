@@ -1,0 +1,2 @@
+The best position for 42  SS 12 is 232,251 with a power of 119.
+Elapsed = 450171.3362 ms

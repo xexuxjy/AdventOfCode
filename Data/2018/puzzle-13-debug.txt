@@ -1,0 +1,2 @@
+Position of final cart is  0,98
+Elapsed = 65.4727 ms
