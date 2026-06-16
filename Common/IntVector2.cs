@@ -184,6 +184,7 @@ public struct IntVector2
     public static readonly IntVector2 Zero = new IntVector2(0, 0);
 
     public static readonly IntVector2[] Directions = new IntVector2[] { Left, Right, Up, Down };
+    public static readonly IntVector2[] Directions2 = new IntVector2[] { Up, Down,Left,Right};
 
 
     public static readonly IntVector2[] DiagonalDirections = new IntVector2[] {new IntVector2(-1,-1),new IntVector2(1,1),new IntVector2(-1,1),new IntVector2(1,-1) };

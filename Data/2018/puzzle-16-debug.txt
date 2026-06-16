@@ -1,0 +1,36 @@
+There are 509 out of 751 test cases that have 3 or more possible matches
+Opcode 0 should be : addr,addi,borr,bori,setr,seti,gtir,gtri,gtrr
+Opcode 1 should be : addi,bori,eqir,eqrr
+Opcode 2 should be : seti,gtri,gtrr
+Opcode 3 should be : muli
+Opcode 4 should be : addr,borr,seti,eqir,eqri
+Opcode 5 should be : borr,bori
+Opcode 6 should be : addi,bori
+Opcode 7 should be : mulr
+Opcode 8 should be : seti,gtrr,eqri
+Opcode 9 should be : addi,borr,bori,seti
+Opcode 10 should be : addr,addi,mulr,muli,banr,bani,borr,bori,setr,seti,gtir,gtri,gtrr
+Opcode 11 should be : seti,eqri
+Opcode 12 should be : addr,addi,mulr,muli
+Opcode 13 should be : seti,gtir,gtri,gtrr,eqir,eqri,eqrr
+Opcode 14 should be : addi,mulr
+Opcode 15 should be : addr,muli,bani,borr,bori,setr,gtrr,eqri
+After clearing
+Opcode 0 should be : setr
+Opcode 1 should be : eqrr
+Opcode 2 should be : gtri
+Opcode 3 should be : muli
+Opcode 4 should be : eqir
+Opcode 5 should be : borr
+Opcode 6 should be : bori
+Opcode 7 should be : mulr
+Opcode 8 should be : gtrr
+Opcode 9 should be : seti
+Opcode 10 should be : banr
+Opcode 11 should be : eqri
+Opcode 12 should be : addr
+Opcode 13 should be : gtir
+Opcode 14 should be : addi
+Opcode 15 should be : bani
+The final value in register 0 is 496
+Elapsed = 16084.3004 ms
