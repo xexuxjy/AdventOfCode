@@ -357,6 +357,41 @@ public static class Helper
         return sb.ToString();
     }
 
+    public static string DrawGridWindowed(char[] data, int width, int height, IntVector2 center, int range)
+    {
+        return DrawGridWindowed(data,width,height,center,range,range);
+    }
+    public static string DrawGridWindowed(char[] data, int width, int height,IntVector2 center,int xRange,int yRange)
+    {
+        int minY = center.Y - yRange;
+        int maxY = center.Y + yRange;
+        
+        int minX = center.X - xRange;
+        int maxX = center.X + xRange;
+        
+        
+        StringBuilder sb = new StringBuilder();
+        for (int y = minY; y < maxY; ++y)
+        {
+            for (int x = minX; x < maxX; ++x)
+            {
+                char c = ' ';
+                if (x >= 0 && x < width && y >= 0 && y < height)
+                {
+                    c = data[y * width + x];
+                }
+                sb.Append(c);
+            }
+
+            sb.AppendLine();
+        }
+
+        return sb.ToString();
+    }
+
+    
+    
+    
     public static string DrawGrid(char[] data, int width, int height,
         Dictionary<char, Spectre.Console.Color> colorMap = null)
     {

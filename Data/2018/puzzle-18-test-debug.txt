@@ -1,0 +1,2 @@
+The result after [10] iterations is Open [32] Wood [37] and Lumberyard [31] for a total of [1147]
+Elapsed = 12.3692 ms

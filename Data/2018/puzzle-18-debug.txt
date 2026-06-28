@@ -1,0 +1,5 @@
+Found a repeat after 511 / 483 iterations
+Found a repeat after 512 / 484 iterations
+Part2 - repeat starts at 512 with a period of 28
+The result after [1000000000] iterations is Open [1584] Wood [598] and Lumberyard [318] for a total of [190164]
+Elapsed = 513.2934 ms
