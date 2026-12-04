@@ -76,6 +76,10 @@ public struct IntVector2
         return value1.X != value2.X || value1.Y != value2.Y;
     }
 
+    public IntVector2 Rotate90()
+    {
+        return new IntVector2(-Y, X);
+    }
     //public static bool operator <(IntVector2 value1, IntVector2 value2)
     //{
     //    return value1.X < value2.X || value1.Y < value2.Y;

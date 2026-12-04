@@ -1,0 +1,2 @@
+Final score is 171338496
+Elapsed = 22.2916 ms

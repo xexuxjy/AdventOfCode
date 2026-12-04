@@ -18,7 +18,9 @@ public class GenerateYear
             Directory.CreateDirectory(codePath);
         }
 
-        for (int i = 0; i < 25; ++i)
+        int numDays = year >= 2025 ? 13 : 25;
+        
+        for (int i = 0; i < numDays; ++i)
         {
             int testId = i + 1;
             string fileName = Path.Combine(codePath, $"Test{testId}_{year}.cs");
@@ -51,7 +53,7 @@ public class GenerateYear
         {
             Directory.CreateDirectory(dataPath);
         }
-        for (int i = 0; i < 25; ++i)
+        for (int i = 0; i < numDays; ++i)
         {
             int testId = i + 1;
             if (!File.Exists(dataPath + $"/puzzle-{testId}-test-input.txt"))

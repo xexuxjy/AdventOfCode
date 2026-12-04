@@ -1,0 +1,2 @@
+There are 196 squares
+Elapsed = 40.0546 ms

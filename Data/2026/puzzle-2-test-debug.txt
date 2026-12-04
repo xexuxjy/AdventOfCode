@@ -1,0 +1,20 @@
+Chose r
+Chose r
+Chose r
+Chose v
+Chose v
+Chose v
+Chose b
+Chose b
+Chose b
+Chose g
+Chose g
+Chose g
+Chose y
+Chose y
+Chose y
+Chose o
+Chose o
+Chose o
+Finished with 103 steps
+Elapsed = 24.0986 ms

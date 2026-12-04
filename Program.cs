@@ -6,13 +6,13 @@ public class Program
 
     static void Main()
     {
-        //new GenerateYear().Create(2018);
+        //new GenerateYear().Create(2026);
 
-        string day = "18";
-        string year = "2018";
+         string day = "3";
+         string year = "2026";
         
-        var type = Type.GetType($"Test{day}_{year}");
-        BaseTest test = (BaseTest)Activator.CreateInstance(type);
+         var type = Type.GetType($"Test{day}_{year}");
+         BaseTest test = (BaseTest)Activator.CreateInstance(type);
         
         //test.SetTestInput().RunTest();
         //test.RunTest();
