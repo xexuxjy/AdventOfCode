@@ -1,0 +1,2 @@
+Total instructions 16
+Elapsed = 58.9963 ms

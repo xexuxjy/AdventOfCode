@@ -1,2 +1,2 @@
 There are 1920 squares
-Elapsed = 820.5346 ms
+Elapsed = 775.1919 ms
